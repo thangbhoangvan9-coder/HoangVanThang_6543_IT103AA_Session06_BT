@@ -1,0 +1,29 @@
+main{
+    background-color: #fff7ed ;
+}
+h1{
+    background-color: #fde68a;
+    text-align: center;
+    color:#92400e 
+}
+.input{
+    text-align: center;
+    background-color: #fed7aa;
+    color:#92400e
+}
+.output{
+    display: block;
+    margin: 0 auto;
+}
+.continue{
+    background-color: white;
+}
+h2{
+    color:#92400e
+}
+.tabel{
+    background-color: white;
+}
+.hello{
+    background-color: white;
+}
